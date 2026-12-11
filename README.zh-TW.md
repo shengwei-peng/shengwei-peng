@@ -26,7 +26,7 @@
 <!-- =========================== 關於我 =========================== -->
 ## 👋 關於我
 
-我是 **[和碩聯合科技 (Pegatron)](https://www.pegatroncorp.com/) 的資深 AI 工程師**，**[PEGAAi](https://www.nvidia.com/zh-tw/customer-stories/pegatron-scales-factory-operations-with-visual-ai-digital-twins/) / [PEGAVERSE](https://www.linkedin.com/company/pegaverse/)** 團隊核心成員 — 打造 **AI-Native、Agentic-first** 的 B2B AI 平台，銜接 **雲原生基礎建設 (PaaS)** 與 **生成式 AI 應用 (SaaS)**。
+我是 **[和碩聯合科技 (Pegatron)](https://www.pegatroncorp.com/) 的資深 AI 工程師**，**[PEGAVERSE](https://www.linkedin.com/company/pegaverse/)**（前身為 **[PEGAAi](https://www.nvidia.com/zh-tw/customer-stories/pegatron-scales-factory-operations-with-visual-ai-digital-twins/)**）團隊核心成員 — 打造 **AI-Native、Agentic-first** 的 B2B AI 平台，銜接 **雲原生基礎建設 (PaaS)** 與 **生成式 AI 應用 (SaaS)**。
 
 - 🤖 **Agentic AI 生態系架構** — 設計自主 **Agentic 工作流**，整合 **Tool Use、Agent Skills、MCP** 與 **多代理協作 (Multi-Agent Orchestration)** 支撐高併發、關鍵任務級的企業應用。
 - ⚡ **AI 驅動工程** — 結合 **規格驅動開發 (SDD)** 與 **Harness Engineering**，搭配 AI 編程代理（Claude Code · Codex · Opencode）以高速度與品質交付可擴展、可追溯的微服務。

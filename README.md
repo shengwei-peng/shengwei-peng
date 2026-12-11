@@ -26,7 +26,7 @@
 <!-- =========================== ABOUT =========================== -->
 ## 👋 About Me
 
-I'm a **Senior AI Engineer at [Pegatron](https://www.pegatroncorp.com/)** and a core member of the **[PEGAAi](https://www.nvidia.com/en-us/customer-stories/pegatron-scales-factory-operations-with-visual-ai-digital-twins/) / [PEGAVERSE](https://www.linkedin.com/company/pegaverse/)** team — building **AI-Native, Agentic-first** B2B AI platforms that bridge **cloud-native infrastructure (PaaS)** and **Generative AI applications (SaaS)** at enterprise scale.
+I'm a **Senior AI Engineer at [Pegatron](https://www.pegatroncorp.com/)** and a core member of the **[PEGAVERSE](https://www.linkedin.com/company/pegaverse/)** team (formerly **[PEGAAi](https://www.nvidia.com/en-us/customer-stories/pegatron-scales-factory-operations-with-visual-ai-digital-twins/)**) — building **AI-Native, Agentic-first** B2B AI platforms that bridge **cloud-native infrastructure (PaaS)** and **Generative AI applications (SaaS)** at enterprise scale.
 
 - 🤖 **Architecting Agentic AI Ecosystems** — Designing autonomous **Agentic workflows** with **Tool Use, Agent Skills, MCP**, and **multi-agent orchestration** to power high-concurrency, mission-critical enterprise tasks at scale.
 - ⚡ **AI-Driven Engineering** — Combining **Spec-Driven Development (SDD)** & **Harness Engineering** with AI coding agents (Claude Code · Codex · Opencode) to ship scalable, traceable microservices with high velocity and quality.
