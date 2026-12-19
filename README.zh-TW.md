@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/shengwei-peng">
-    <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+TC&weight=600&size=22&duration=2800&pause=600&color=58A6FF&center=true&vCenter=true&width=820&lines=%E8%B3%87%E6%B7%B1+AI+%E5%B7%A5%E7%A8%8B%E5%B8%AB+%40+%E5%92%8C%E7%A2%A9%E8%81%AF%E5%90%88%E7%A7%91%E6%8A%80;%E6%89%93%E9%80%A0+AI-Native+%C2%B7+Agentic+%E7%B3%BB%E7%B5%B1+%C2%B7+%E7%94%9F%E6%88%90%E5%BC%8F+AI;%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8+%C2%B7+%E9%9B%BB%E6%A9%9F%E5%B7%A5%E7%A8%8B%E7%A2%A9%E5%A3%AB;%E5%9C%8B%E5%AE%B6%E7%B4%9A+AI+%E7%AB%B6%E8%B3%BD%E5%89%8D+1%25" alt="資深 AI 工程師 @ 和碩聯合科技 · 打造 AI-Native、Agentic 系統、生成式 AI · 國立臺灣科技大學電機工程碩士 · 國家級 AI 競賽前 1%"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+TC&weight=600&size=22&duration=2800&pause=600&color=58A6FF&center=true&vCenter=true&width=820&lines=%E8%B3%87%E6%B7%B1+AI+%E5%B7%A5%E7%A8%8B%E5%B8%AB+%40+%E5%92%8C%E7%A2%A9%E8%81%AF%E5%90%88%E7%A7%91%E6%8A%80;%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8+%C2%B7+%E9%9B%BB%E6%A9%9F%E5%B7%A5%E7%A8%8B%E7%A2%A9%E5%A3%AB;AI+Agents+%C2%B7+%E8%A9%95%E6%B8%AC+%C2%B7+%E7%94%9F%E7%94%A2%E7%B4%9A+LLM+%E7%B3%BB%E7%B5%B1" alt="資深 AI 工程師 @ 和碩聯合科技 · 國立臺灣科技大學電機工程碩士 · AI Agents、評測、生產級 LLM 系統"/>
   </a>
 </p>
 
@@ -26,11 +26,12 @@
 <!-- =========================== 關於我 =========================== -->
 ## 👋 關於我
 
-我是 **[和碩聯合科技 (Pegatron)](https://www.pegatroncorp.com/) 的資深 AI 工程師**，**[PEGAVERSE](https://www.linkedin.com/company/pegaverse/)**（前身為 **[PEGAAi](https://www.nvidia.com/zh-tw/customer-stories/pegatron-scales-factory-operations-with-visual-ai-digital-twins/)**）團隊核心成員 — 打造 **AI-Native、Agentic-first** 的 B2B AI 平台，銜接 **雲原生基礎建設 (PaaS)** 與 **生成式 AI 應用 (SaaS)**。
+我打造 AI agents，也打造能證明它們有效的評測。我是 **[和碩聯合科技 (Pegatron)](https://www.pegatroncorp.com/) 的資深 AI 工程師**，**[PEGAVERSE](https://www.linkedin.com/company/pegaverse/)**（前身為 **[PEGAAi](https://www.nvidia.com/zh-tw/customer-stories/pegatron-scales-factory-operations-with-visual-ai-digital-twins/)**）團隊核心成員，這是一個服務 **7,000+ 使用者**與 **10+ 企業客戶**的企業級 Agentic AI 平台。
 
-- 🤖 **Agentic AI 生態系架構** — 設計自主 **Agentic 工作流**，整合 **Tool Use、Agent Skills、MCP** 與 **多代理協作 (Multi-Agent Orchestration)** 支撐高併發、關鍵任務級的企業應用。
-- ⚡ **AI 驅動工程** — 結合 **規格驅動開發 (SDD)** 與 **Harness Engineering**，搭配 AI 編程代理（Claude Code · Codex · Opencode）以高速度與品質交付可擴展、可追溯的微服務。
-- 🛡️ **生產級 LLM 基礎建設** — 於 **Kubernetes** 打造 **LLMOps** 管線，聚焦可擴展 **LLM 部署、RAG**、CI/CD、**SRE 級系統可靠性**，以及企業級 **ISO 42001** Responsible AI 治理。
+- 🤖 **AI Agents** — Tool Use、Agent Skills、MCP 與多代理協作，支援企業工作流程。
+- 📏 **評測 (Evaluation)** — RAG 與 Agent 的自動化評測，包含繁體中文的評審模型。
+- 🚀 **生產級 LLM 系統** — 在 Kubernetes 上交付並維運 LLM 服務，搭配 CI/CD 與可觀測性。
+- 🐍 **開源社群** — **Python 軟體基金會 (Python Software Foundation, PSF)** 的 **Contributing Member（貢獻會員）**。
 
 > *「AI 是新的電力。」* — **Andrew Ng（吳恩達）**
 
@@ -87,7 +88,7 @@
   <td valign="top" width="190"><b>2024.02 – 2025.07</b></td>
   <td>
     <b>電機工程研究所 · 碩士</b><br/>
-    <a href="https://www.ntust.edu.tw/"><b>國立臺灣科技大學 (NTUST)</b></a><br/>
+    <a href="https://www.ntust.edu.tw/"><b>國立臺灣科技大學 (Taiwan Tech)</b></a><br/>
     <sub>GPA <b>4.3 / 4.3</b></sub>
   </td>
 </tr>
@@ -95,7 +96,7 @@
   <td valign="top"><b>2023.02 – 2024.01</b></td>
   <td>
     <b>智慧製造科技研究所 · 碩士</b><br/>
-    <a href="https://www.ntust.edu.tw/"><b>國立臺灣科技大學 (NTUST)</b></a><br/>
+    <a href="https://www.ntust.edu.tw/"><b>國立臺灣科技大學 (Taiwan Tech)</b></a><br/>
     <sub>GPA <b>4.3 / 4.3</b></sub>
   </td>
 </tr>

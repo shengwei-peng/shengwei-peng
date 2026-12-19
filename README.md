@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/shengwei-peng">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=600&color=58A6FF&center=true&vCenter=true&width=820&lines=Senior+AI+Engineer+%40+Pegatron;Building+AI-Native+%C2%B7+Agentic+Systems+%C2%B7+Generative+AI;M.S.+Electrical+Engineering+%40+NTUST;Top+1%25+in+National+AI+Competitions" alt="Senior AI Engineer at Pegatron · Building AI-Native, Agentic Systems, Generative AI · M.S. Electrical Engineering at NTUST · Top 1% in National AI Competitions"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=600&color=58A6FF&center=true&vCenter=true&width=820&lines=Senior+AI+Engineer+%40+Pegatron;M.S.+Electrical+Engineering+%40+Taiwan+Tech;AI+Agents+%C2%B7+Evaluation+%C2%B7+Production+LLM+Systems" alt="Senior AI Engineer at Pegatron · M.S. Electrical Engineering at Taiwan Tech · AI Agents, Evaluation, Production LLM Systems"/>
   </a>
 </p>
 
@@ -26,11 +26,12 @@
 <!-- =========================== ABOUT =========================== -->
 ## 👋 About Me
 
-I'm a **Senior AI Engineer at [Pegatron](https://www.pegatroncorp.com/)** and a core member of the **[PEGAVERSE](https://www.linkedin.com/company/pegaverse/)** team (formerly **[PEGAAi](https://www.nvidia.com/en-us/customer-stories/pegatron-scales-factory-operations-with-visual-ai-digital-twins/)**) — building **AI-Native, Agentic-first** B2B AI platforms that bridge **cloud-native infrastructure (PaaS)** and **Generative AI applications (SaaS)** at enterprise scale.
+I build AI agents — and the evals that prove they work. I'm a **Senior AI Engineer at [Pegatron](https://www.pegatroncorp.com/)** and a core member of the **[PEGAVERSE](https://www.linkedin.com/company/pegaverse/)** team (formerly **[PEGAAi](https://www.nvidia.com/en-us/customer-stories/pegatron-scales-factory-operations-with-visual-ai-digital-twins/)**), an enterprise agentic AI platform serving **7,000+ users** and **10+ enterprise customers**.
 
-- 🤖 **Architecting Agentic AI Ecosystems** — Designing autonomous **Agentic workflows** with **Tool Use, Agent Skills, MCP**, and **multi-agent orchestration** to power high-concurrency, mission-critical enterprise tasks at scale.
-- ⚡ **AI-Driven Engineering** — Combining **Spec-Driven Development (SDD)** & **Harness Engineering** with AI coding agents (Claude Code · Codex · Opencode) to ship scalable, traceable microservices with high velocity and quality.
-- 🛡️ **Production-Ready LLM Infrastructure** — Engineering **LLMOps** pipelines on **Kubernetes** for scalable **LLM deployment, RAG**, CI/CD, **SRE-grade reliability**, and **ISO 42001** Responsible AI governance at enterprise scale.
+- 🤖 **AI agents** — tool use, agent skills, MCP and multi-agent orchestration for enterprise workflows.
+- 📏 **Evaluation** — automated evaluation for RAG and agents, including Traditional Chinese judges.
+- 🚀 **Production LLM systems** — shipping and operating LLM services on Kubernetes with CI/CD and observability.
+- 🐍 **Open Source Community** — **Contributing Member** of the **Python Software Foundation (PSF)**.
 
 > *"AI is the new electricity."* — **Andrew Ng**
 
@@ -87,7 +88,7 @@ I'm a **Senior AI Engineer at [Pegatron](https://www.pegatroncorp.com/)** and a 
   <td valign="top" width="190"><b>Feb 2024 – Jul 2025</b></td>
   <td>
     <b>Master of Science · Electrical Engineering</b><br/>
-    <a href="https://www.ntust.edu.tw/?Lang=en"><b>National Taiwan University of Science and Technology (NTUST)</b></a><br/>
+    <a href="https://www.ntust.edu.tw/?Lang=en"><b>National Taiwan University of Science and Technology (Taiwan Tech)</b></a><br/>
     <sub>GPA <b>4.3 / 4.3</b></sub>
   </td>
 </tr>
@@ -95,7 +96,7 @@ I'm a **Senior AI Engineer at [Pegatron](https://www.pegatroncorp.com/)** and a 
   <td valign="top"><b>Feb 2023 – Jan 2024</b></td>
   <td>
     <b>Master of Science · Graduate Institute of Intelligent Manufacturing Technology</b><br/>
-    <a href="https://www.ntust.edu.tw/?Lang=en"><b>National Taiwan University of Science and Technology (NTUST)</b></a><br/>
+    <a href="https://www.ntust.edu.tw/?Lang=en"><b>National Taiwan University of Science and Technology (Taiwan Tech)</b></a><br/>
     <sub>GPA <b>4.3 / 4.3</b></sub>
   </td>
 </tr>
