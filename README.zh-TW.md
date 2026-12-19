@@ -30,8 +30,8 @@
 
 - 🤖 **AI Agents** — Tool Use、Agent Skills、MCP 與多代理協作，支援企業工作流程。
 - 📏 **評測 (Evaluation)** — RAG 與 Agent 的自動化評測，包含繁體中文的評審模型。
-- 🚀 **生產級 LLM 系統** — 在 Kubernetes 上交付並維運 LLM 服務，搭配 CI/CD 與可觀測性。
-- 🐍 **開源社群** — **Python 軟體基金會 (Python Software Foundation, PSF)** 的 **Contributing Member（貢獻會員）**。
+- 🚀 **生產環境 (Production)** — 在 Kubernetes 上交付並維運 LLM 服務，搭配 CI/CD 與可觀測性。
+- 🐍 **開源 (Open Source)** — **Python 軟體基金會 (Python Software Foundation, PSF)** 的 **Contributing Member（貢獻會員）**。
 
 > *「AI 是新的電力。」* — **Andrew Ng（吳恩達）**
 
