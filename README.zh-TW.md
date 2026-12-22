@@ -85,7 +85,7 @@
 
 <table>
 <tr>
-  <td valign="top" width="190"><b>2024.02 – 2025.07</b></td>
+  <td valign="top" width="190"><b>2024.02 – 2025.06</b></td>
   <td>
     <b>電機工程研究所 · 碩士</b><br/>
     <a href="https://www.ntust.edu.tw/"><b>國立臺灣科技大學 (Taiwan Tech)</b></a><br/>

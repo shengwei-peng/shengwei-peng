@@ -26,7 +26,7 @@
 <!-- =========================== ABOUT =========================== -->
 ## 👋 About Me
 
-I build AI agents — and the evals that prove they work. I'm a **Senior AI Engineer at [Pegatron](https://www.pegatroncorp.com/)** and a core member of the **[PEGAVERSE](https://www.linkedin.com/company/pegaverse/)** team (formerly **[PEGAAi](https://www.nvidia.com/en-us/customer-stories/pegatron-scales-factory-operations-with-visual-ai-digital-twins/)**), an enterprise agentic AI platform serving **7,000+ users** and **10+ enterprise customers**.
+I build AI agents — and the evals that prove they work. I'm a **Senior AI Engineer at [Pegatron](https://www.pegatroncorp.com/)** and a core developer of **[PEGAVERSE](https://www.linkedin.com/company/pegaverse/)** (formerly **[PEGAAi](https://www.nvidia.com/en-us/customer-stories/pegatron-scales-factory-operations-with-visual-ai-digital-twins/)**), an enterprise agentic AI platform serving **7,000+ users** and **10+ enterprise customers**.
 
 - 🤖 **AI agents** — tool use, agent skills, MCP and multi-agent orchestration for enterprise workflows.
 - 📏 **Evaluation** — automated evaluation for RAG and agents, including Traditional Chinese judges.
@@ -85,7 +85,7 @@ I build AI agents — and the evals that prove they work. I'm a **Senior AI Engi
 
 <table>
 <tr>
-  <td valign="top" width="190"><b>Feb 2024 – Jul 2025</b></td>
+  <td valign="top" width="190"><b>Feb 2024 – Jun 2025</b></td>
   <td>
     <b>Master of Science · Electrical Engineering</b><br/>
     <a href="https://www.ntust.edu.tw/?Lang=en"><b>National Taiwan University of Science and Technology (Taiwan Tech)</b></a><br/>
