@@ -31,7 +31,7 @@ I build AI agents — and the evals that prove they work. I'm a **Senior AI Engi
 - 🤖 **AI agents** — tool use, agent skills, MCP and multi-agent orchestration for enterprise workflows.
 - 📏 **Evaluation** — automated evaluation for RAG and agents, including Traditional Chinese judges.
 - 🚀 **Production** — shipping and operating LLM services on Kubernetes with CI/CD and observability.
-- 🐍 **Open Source** — **Lifetime Member** of the **OWASP Foundation** and **Contributing Member** of the **Python Software Foundation (PSF)**.
+- 🐍 **Open Source** — **OWASP Foundation** Lifetime Member · **Python Software Foundation** Contributing Member.
 
 > *"AI is the new electricity."* — **Andrew Ng**
 
